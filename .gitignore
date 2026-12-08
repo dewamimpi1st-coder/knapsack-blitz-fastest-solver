@@ -1,0 +1,8 @@
+# make.fun kit (downloaded, never committed)
+kit.tar.gz
+kit/
+# builder handoff notes (not part of the entry)
+RESUME.md
+# local test artefacts
+__pycache__/
+*.pyc
